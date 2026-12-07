@@ -1,0 +1,10 @@
+{
+  "name": "coach-formation",
+  "version": "1.0.0",
+  "description": "Coach de formation personnel pour Claude Code : repère les compétences à travailler, trouve des formations vérifiées (dans ta langue d'abord), les planifie dans ton calendrier et assure le suivi avec des mini-quiz.",
+  "author": {
+    "name": "jab pnj"
+  },
+  "license": "MIT",
+  "keywords": ["formation", "apprentissage", "coaching", "skills", "francais"]
+}

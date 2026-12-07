@@ -1,0 +1,14 @@
+{
+  "name": "coach-formation",
+  "owner": {
+    "name": "jab pnj"
+  },
+  "plugins": [
+    {
+      "name": "coach-formation",
+      "description": "Coach de formation personnel : bilan, formations vérifiées, planification et suivi.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
